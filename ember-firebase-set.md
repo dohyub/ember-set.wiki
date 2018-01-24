@@ -32,3 +32,4 @@ npm 으로 설치
 npm 설치
 `emberfire-autoconfig`
 ember install htkm/emberfire-autoconfig 로 설치
+`ember install ember-firebase-sdk`
